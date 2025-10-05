@@ -1,0 +1,71 @@
+﻿# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+.BIN/
+System Volume Information/
+
+# Node / n8n
+node_modules/
+.n8n/
+.env
+.env.*
+*.local
+*.env.local
+*.env.development.local
+*.env.test.local
+*.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary/lock files
+*.lock
+*.tmp
+*.temp
+~$*
+
+# Archives/binaries
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bz2
+*.xz
+*.exe
+*.msi
+*.msix
+*.msixbundle
+*.apk
+*.dmg
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Docker
+.env.docker
+docker-compose.override.yml
+
+# macOS Finder tags
+.AppleDouble
+.LSOverride
+
+# Windows image cache
+ehthumbs.db
+
+# Cache
+.cache/
+.tmp/
